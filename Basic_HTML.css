@@ -1,0 +1,52 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 20px;
+	background: linear-gradient(135deg, lightblue, purple);
+	color: #f3eaea;
+}
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+th, td {
+	padding: 8px;
+	text-align: left;
+	border-bottom: 1px solid #ddd;
+}
+th {
+	background-color: #f2f2f2;
+}
+ul {
+	list-style-type: disc;
+	padding-left: 20px;
+}
+a {
+	color: blue;
+	text-decoration: none;
+}
+a:hover {
+	text-decoration: underline;
+}
+img {
+	max-width: 100%;
+	height: auto;
+}
+audio, video {
+	display: block;
+	margin-top: 10px;
+}
+h1, h2 {
+	color: #000000;
+}
+
+a:hover, button:hover, input[type="submit"]:hover, .card:hover, table:hover {
+	filter: brightness(0.95);
+	box-shadow: 0 0 8px rgba(0,0,0,0.15);
+	transition: all 0.2s;
+}
+p {
+	color: #555;
+}
+h3 {
+	color: #333;
+}

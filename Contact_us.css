@@ -1,0 +1,59 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 20px;
+	background: linear-gradient(135deg, #00b7ff 0%, #b700ff 100%);
+	color: #333;
+}
+.contact-card {
+	max-width: 400px;
+	margin: 30px auto 20px auto;
+	padding: 24px 32px;
+	background: #fff;
+	border-radius: 18px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+	text-align: center;
+}
+.contact-card h2 {
+	margin-bottom: 10px;
+	color: #00b7ff;
+}
+.contact-card p {
+	margin: 6px 0;
+}
+.social-icons {
+	margin-top: 12px;
+}
+.social-icons a {
+	display: inline-block;
+	margin: 0 8px;
+	text-decoration: none;
+	font-size: 22px;
+	color: #00b7ff;
+	transition: color 0.2s;
+}
+.social-icons a:hover {
+	color: #b700ff;
+}
+h1 {
+	color: black;
+	text-align: center;
+}
+
+a:hover, button:hover, input[type="submit"]:hover, .card:hover{
+	filter: brightness(0.95);
+	box-shadow: 0 0 8px rgba(0,0,0,0.15);
+	transition: all 0.2s;
+}
+input[type="submit"] {
+	background-color: #00b7ff;
+	color: white;
+    border-radius: 100px;
+}
+.contact-form {
+	max-width: 400px;
+	margin: 30px auto;
+	padding: 24px 32px;
+	background: #fff;
+	border-radius: 18px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+}
